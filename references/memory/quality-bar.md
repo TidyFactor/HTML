@@ -1,5 +1,7 @@
 # Memory: quality-bar (Static HTML Anti-Slop & Quality Gate)
 
+<!-- last-verified: 2026-12-22 -->
+
 Enforces 100% serverless static perfection, semantic HTML5, zero broken paths, and fast Lighthouse scores.
 
 ---

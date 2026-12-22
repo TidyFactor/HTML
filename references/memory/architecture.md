@@ -1,5 +1,7 @@
 # Memory: architecture (Static Site Tree & Hygiene Rules)
 
+<!-- last-verified: 2026-12-22 -->
+
 Defines file structure and component patterns for 100% static hosting.
 
 ---
